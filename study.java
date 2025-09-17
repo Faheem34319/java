@@ -20,8 +20,11 @@ class bankaccount
     }
     void display()
     {
-        System.out.println("account number :"+accno+" \n interest is: "+(bal/100+interestrate));
+        System.out.println("account number  is :"+accno+" \n interest is: "+(bal/100+interestrate));
     }
+}
+public class study
+{
     public static void main(String[]args)
     {
         bankaccount b1=new bankaccount(1000,1000);
